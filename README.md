@@ -51,7 +51,7 @@
 - [ ] Өнімділікті оңтайландыру
 - [ ] Ойын процесін толық тестілеу
 
-**Қазіргі шектеу:** APK құрастырылады және қолданба ашылады, алайда PLAY басылғаннан кейін графикалық жүйеде қате болып, қолданба жабылады. Бұл мәселе әзірге зерттеліп жатыр.
+**Қазіргі жағдай:** Ойын іске қосылады және жұмыс істейді. Дегенмен, кей жағдайларда графикалық ақаулар байқалуы мүмкін.
 
 ### 💿 Ойын файлдары
 
@@ -100,7 +100,7 @@ The goal is to execute the recompiled PS2 game code natively on Android and adap
 - [ ] Performance optimization
 - [ ] Complete gameplay testing
 
-**Current limitation:** The APK builds and the application opens, but pressing PLAY causes a crash in the graphics subsystem. The issue is currently under investigation.
+**Current status:** The game launches and runs, although occasional graphical glitches may occur.
 
 ### 💿 Game Files
 
@@ -149,7 +149,7 @@ Bug reports and technical suggestions are welcome.
 - [ ] Оптимизация производительности
 - [ ] Полное тестирование игрового процесса
 
-**Текущее ограничение:** APK собирается, приложение запускается, однако после нажатия PLAY происходит сбой графической подсистемы и приложение закрывается. Проблема находится в стадии исследования.
+**Текущий статус:** Игра запускается и работает, однако иногда могут возникать графические артефакты.
 
 ### 💿 Файлы игры
 
